@@ -4,7 +4,7 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - ./src:/var/www/html
+      - ./:/var/www/html
     environment:
       DB_HOST: db
       DB_NAME: skillswap
@@ -22,6 +22,16 @@ services:
     volumes:
       - db_data:/var/lib/postgresql/data
       - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+  pgadmin:
+    image: dpage/pgadmin4
+    ports:
+      - "8081:80"
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@skillswap.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+    depends_on:
+      - db
 
 volumes:
   db_data:

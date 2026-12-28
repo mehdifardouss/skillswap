@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #0b0d13;
+    color: #f5f5f5;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* LEFT SIDE */
+
+.auth-left {
+    position: relative;
+    min-height: 100vh;
+    padding: 45px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgba(8, 10, 17, .94), rgba(8, 10, 17, .55)),
+        url("../src/images/skill.jpg") center / cover no-repeat;
+}
+
+.auth-brand,
+.mobile-brand {
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.auth-brand span,
+.mobile-brand span {
+    color: #b49aff;
+}
+
+.auth-presentation {
+    position: relative;
+    z-index: 1;
+    max-width: 520px;
+}
+
+.auth-tag,
+.form-label {
+    color: #b49aff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.auth-presentation h1 {
+    margin: 22px 0;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 4vw, 58px);
+    line-height: 1.15;
+    font-weight: 600;
+}
+
+.auth-presentation p {
+    max-width: 430px;
+    color: #c2c3cc;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.auth-quote {
+    margin-top: 40px;
+    color: #e0d8f8;
+    font-size: 14px;
+}
+
+.auth-quote span {
+    color: #b49aff;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    vertical-align: -10px;
+    margin-right: 8px;
+}
+
+.auth-left-footer {
+    color: #a0a1ad;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* RIGHT SIDE */
+
+.auth-right {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 9%;
+    background: #0b0d13;
+}
+
+.auth-form-container {
+    width: 100%;
+    max-width: 430px;
+}
+
+.mobile-brand {
+    display: none;
+    margin-bottom: 40px;
+}
+
+.form-heading {
+    margin-bottom: 35px;
+}
+
+.form-heading h2 {
+    margin: 15px 0 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.form-heading p {
+    color: #9295a3;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* FORM */
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    color: #dedee5;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    height: 53px;
+    padding: 0 16px;
+    border: 1px solid #292d3a;
+    border-radius: 9px;
+    outline: none;
+    background: #131620;
+    color: #ffffff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    transition: .25s;
+}
+
+.form-group input::placeholder {
+    color: #666b7a;
+}
+
+.form-group input:focus {
+    border-color: #a58aff;
+    box-shadow: 0 0 0 3px rgba(165, 138, 255, .10);
+}
+
+.submit-button {
+    width: 100%;
+    min-height: 54px;
+    margin-top: 8px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: none;
+    border-radius: 9px;
+    background: #a58aff;
+    color: #11111a;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.submit-button:hover {
+    background: #bba8ff;
+    transform: translateY(-2px);
+}
+
+.submit-button span {
+    font-size: 20px;
+}
+
+/* MESSAGES */
+
+.form-message {
+    padding: 13px 15px;
+    margin-bottom: 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.error-message {
+    border: 1px solid rgba(255, 100, 100, .25);
+    background: rgba(255, 75, 75, .08);
+    color: #ff9999;
+}
+
+.success-message {
+    border: 1px solid rgba(80, 210, 140, .25);
+    background: rgba(80, 210, 140, .08);
+    color: #8be0b0;
+}
+
+/* LINKS */
+
+.form-footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.form-footer p {
+    margin-bottom: 14px;
+    color: #9295a3;
+    font-size: 13px;
+}
+
+.outline-button {
+    width: 100%;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #343747;
+    border-radius: 9px;
+    color: #d8caff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .25s;
+}
+
+.outline-button:hover {
+    border-color: #a58aff;
+    background: rgba(165, 138, 255, .08);
+}
+
+.back-link {
+    display: block;
+    margin-top: 28px;
+    color: #777c8b;
+    text-align: center;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.back-link:hover {
+    color: #b49aff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .auth-page {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-left {
+        display: none;
+    }
+
+    .auth-right {
+        min-height: 100vh;
+        padding: 40px 25px;
+    }
+
+    .mobile-brand {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-heading h2 {
+        font-size: 29px;
+    }
+
+    .auth-right {
+        padding: 30px 22px;
+    }
+}
